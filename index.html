@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Algorithm Visualizer</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h2>Algorithm Visualizer</h2>
+
+<div class="controls">
+
+<button onclick="generateArray()">Generate Array</button>
+
+<select id="algo">
+<option value="bubble">Bubble Sort</option>
+<option value="selection">Selection Sort</option>
+<option value="insertion">Insertion Sort</option>
+</select>
+
+<label>Speed</label>
+<input type="range" id="speed" min="1" max="200" value="50">
+
+<button onclick="startSort()">Start</button>
+
+</div>
+
+<div id="array"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
